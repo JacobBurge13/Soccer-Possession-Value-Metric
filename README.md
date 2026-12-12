@@ -4,8 +4,8 @@
 Possession Value(PV) is a metric I developed to quantifying individual contributions in soccer by measuring how actions influence a team's likelihood of scoring and conceding goals.
 
 The metric utilizes two machine learning models trained on MLS match event data:
-1. Scoring Probability Model: Estimates the probability of a team scoring
-2. Conceding Probability Model: Estimates the probability of a team conceding.
+- **Scoring Probability Model:** Estimates the probability of a team scoring
+- ** Conceding Probability Model:** Estimates the probability of a team conceding.
 
 The difference between these probabilities represents the value of a given game state. Individual actions are evaluated on how they change this value, rewarding players for increasing their team's scoring probability or reducing their team's conceding proability.
 
